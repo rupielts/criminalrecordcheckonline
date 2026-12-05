@@ -114,3 +114,9 @@ nav.main ul.dd-menu{position:static;box-shadow:none;background:rgba(0,0,0,.2);mi
 nav.main ul.dd-menu a{padding:12px 18px;border-top:1px solid rgba(255,255,255,.12)}
 }
 /* DD-END */
+
+.hero .wrap.hero-grid{max-width:1080px;display:flex;align-items:center;justify-content:space-between;gap:48px}
+.hero-text{flex:1;min-width:0;max-width:700px}
+.hero-logo{flex:0 0 280px}
+.hero-logo img{display:block;width:280px;height:280px;filter:drop-shadow(0 10px 20px rgba(20,48,79,.28))}
+@media(max-width:860px){.hero-logo{display:none}}
