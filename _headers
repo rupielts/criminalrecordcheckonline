@@ -32,3 +32,6 @@ https://:version.:project.pages.dev/*
 
 /assets/logo-400.webp
   Cache-Control: public, max-age=2592000
+
+/assets/ripple.js
+  Cache-Control: public, max-age=3600

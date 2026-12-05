@@ -46,4 +46,5 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 })();
 </script><script>(function(){var b=document.querySelector(".menu-btn"),n=document.querySelector("nav.main");if(!b)return;function c(){n.classList.remove("open");b.setAttribute("aria-expanded","false")}b.addEventListener("click",function(){var o=n.classList.toggle("open");b.setAttribute("aria-expanded",String(o))});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&n.classList.contains("open")){c();b.focus()}})})();</script>
 <script>(function(){var d=document.querySelector(".dd"),b=d&&d.querySelector(".dd-btn");if(!b)return;function s(o){d.classList.toggle("open",o);b.setAttribute("aria-expanded",String(o))}b.addEventListener("click",function(e){e.stopPropagation();s(!d.classList.contains("open"))});document.addEventListener("click",function(e){if(!d.contains(e.target))s(false)});document.addEventListener("keydown",function(e){if(e.key==="Escape"&&d.classList.contains("open")){s(false);b.focus()}})})();</script>
+<script src="/assets/ripple.js?v=1" defer></script>
 </body></html>
