@@ -5,13 +5,13 @@
 (function () {
   if (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
-  var cv, ctx, img, px, W, H, S, b1, b2, raf = 0, quiet = 0, src = [];
-  var DAMP = 0.988;  // how quickly the waves fade
+  var cv, ctx, img, px, W, H, S, b1, b2, raf = 0, quiet = 0, src = [], last = 0, acc = 0;
+  var DAMP = 0.984;  // how quickly the waves fade (per step)
   var AMP = 40;      // strength of the drop
   var G = 0.042;     // shading strength
   var P = 12;        // wave period in steps: sets the spacing between rings
   var N = 40;        // length of the drop in steps: sets how many rings
-  var TICKS = 2;     // simulation steps per frame: sets how fast the rings travel
+  var TPS = 50;       // simulation steps per second: sets how fast the rings travel (lower = slower)
 
   function make() {
     var vw = innerWidth, vh = innerHeight;
@@ -81,14 +81,21 @@
 
   function stop() {
     if (raf) cancelAnimationFrame(raf);
-    raf = 0; quiet = 0;
+    raf = 0; quiet = 0; last = 0; acc = 0;
     if (ctx) ctx.clearRect(0, 0, W, H);
     if (b1) { b1.fill(0); b2.fill(0); }
   }
 
-  function frame() {
-    for (var q = 0; q < TICKS; q++) { inject(); step(); }
-    render();
+  function frame(now) {
+    if (!last) last = now;
+    var dt = now - last;
+    if (dt > 50) dt = 50;            // avoid a jump after the tab was in the background
+    last = now;
+    acc += dt * TPS / 1000;          // steps are timed by the clock, so speed is the same on any screen
+    var n = acc | 0;
+    acc -= n;
+    for (var q = 0; q < n; q++) { inject(); step(); }
+    if (n) render();
     if (quiet > 25 && !src.length) { stop(); return; }
     raf = requestAnimationFrame(frame);
   }
