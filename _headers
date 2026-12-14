@@ -35,3 +35,6 @@ https://:version.:project.pages.dev/*
 
 /assets/ripple.js
   Cache-Control: no-cache
+
+/assets/site.js
+  Cache-Control: no-cache

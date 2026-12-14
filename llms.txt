@@ -5,8 +5,9 @@
 ## Facts
 - Business: Surrey Fingerprint Company, 112-8232 120 St, Surrey, BC V3W 3N4
 - Phone: 604-825-0177. Email: info@surreyfingerprint.com
-- CPIC name-based check: $45 CAD. CRJMC check: $50 CAD
-- Online applications are completed on a screening partner's website (everify.reliabilityscreening.ca)
+- Standard CPIC name-based check: $45 CAD. Premium CPIC check (CRJMC): $50 CAD. On the application page they are labelled Standard and Premium (CRJMC)
+- Online applications are completed on a screening partner's website (everify.reliabilityscreening.ca). Applicants pay first, then complete an application form sent by email. Results arrive by email as a digital copy only. Fees are non-refundable once the application form has been sent
+- People with a criminal conviction in Canada without a pardon or record suspension, or whose name-based result comes back incomplete, need a fingerprint-based check instead
 - Fingerprinting (digital and ink-and-roll) is done in person in Surrey, BC
 - Service focus: British Columbia, Ontario, Alberta, Manitoba; online applications open across Canada
 
